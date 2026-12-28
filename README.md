@@ -1,9 +1,11 @@
-<img width="1000" height="405" alt="download" src="https://github.com/user-attachments/assets/cacb6c00-1a50-4de6-aa9d-665ca324707a" />
 <p align="center">
-  <img width="303" height="145" alt="Banner" src="https://github.com" />
+  <a href="https://github.com">
+    <img width="303" height="145" alt="My Main Account" src="https://github.com/user-attachments/assets/0d0aea63-8d68-490e-9de9-d98cb35fc669" />
+  </a>
 </p>
 
-<h2 align="center">Nhat Anh — Code như ninja, fix bug như mở gacha</h2>
+
+
 
 ```jsonc
 {
