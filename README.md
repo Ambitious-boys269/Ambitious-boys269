@@ -1,8 +1,9 @@
 <p align="center">
   <a href="https://github.com">
-    <img width="303" height="145" alt="My Main Account" src="https://github.com/user-attachments/assets/0d0aea63-8d68-490e-9de9-d98cb35fc669" />
+    <img width="100%" alt="Banner" src="https://github.com/user-attachments/assets/a0c9e8cb-e907-4800-a6d4-ff921b74a2fc" />
   </a>
 </p>
+
 
 
 
@@ -30,4 +31,5 @@
   &nbsp;•&nbsp;
   <a href="https://github.com"><b>🐙 GitHub</b></a>
 </p>
+ 
  
